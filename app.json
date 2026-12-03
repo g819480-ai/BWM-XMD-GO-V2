@@ -24,9 +24,9 @@
       "required": true
     },
     "OWNER_NUMBER": {
-      "description": "Put any phone numbers you want to be bot owner without + or spaces. Ex: 2547123456797",
-      "required": true
-    },
+  "description": "Enter the bot owner's phone number without + or spaces.",
+  "required": true
+}
     "DEVICE_MODE": {
       "description": "Device mode: iPhone (plain text) or Android (full features with buttons)",
       "value": "Android",
