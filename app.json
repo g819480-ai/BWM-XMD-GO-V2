@@ -1,3 +1,4 @@
+
 {
   "name": "BWM-XMD",
   "description": "This is a simple whatsapp bot built with nodejs to make your WhatsApp enjoyable",
@@ -24,9 +25,9 @@
       "required": true
     },
     "OWNER_NUMBER": {
-  "description": "Enter the bot owner's phone number without + or spaces.",
-  "required": true
-}
+      "description": "Enter the bot owner's phone number without + or spaces.",
+      "required": true
+    },
     "DEVICE_MODE": {
       "description": "Device mode: iPhone (plain text) or Android (full features with buttons)",
       "value": "Android",
